@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250">
+  <defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="cardbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0d33"/><stop offset="1" stop-color="#0a0518"/></linearGradient>
+  </defs>
+  <g>
+    <rect x="1" y="1" width="283" height="248" rx="16" fill="url(#cardbg)" stroke="#ff2e88" stroke-opacity="0.55" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.3;0.9;0.3" dur="3s" begin="0.0s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="24" y="1" width="60" height="3" rx="1.5" fill="#ff2e88" filter="url(#g)"/>
+    <g transform="translate(22,34)" fill="none" stroke="#ff2e88" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" filter="url(#g)"><rect x="4" y="8" width="40" height="32" rx="4"/><line x1="4" y1="16" x2="44" y2="16"/><circle cx="10" cy="12" r="1.2"/><circle cx="15" cy="12" r="1.2"/><rect x="10" y="22" width="12" height="12" rx="2"/><line x1="27" y1="24" x2="38" y2="24"/><line x1="27" y1="30" x2="35" y2="30"/></g>
+    <text x="24" y="132" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#ffffff">Plataformas a medida</text>
+    <text y="166" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#b9a8dc"><tspan x="24" dy="0">Sistemas de gestión, paneles</tspan><tspan x="24" dy="22">de control, registro e</tspan><tspan x="24" dy="22">inscripciones.</tspan></text>
+  </g>
+  <g>
+    <rect x="306" y="1" width="283" height="248" rx="16" fill="url(#cardbg)" stroke="#ff9e3d" stroke-opacity="0.55" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.3;0.9;0.3" dur="3s" begin="0.75s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="329" y="1" width="60" height="3" rx="1.5" fill="#ff9e3d" filter="url(#g)"/>
+    <g transform="translate(327,34)" fill="none" stroke="#ff9e3d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" filter="url(#g)"><path d="M27 4 L10 27 H23 L20 44 L38 20 H25 Z"/></g>
+    <text x="329" y="132" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#ffffff">Automatización</text>
+    <text y="166" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#b9a8dc"><tspan x="329" dy="0">Procesos manuales convertidos</tspan><tspan x="329" dy="22">en flujos que corren solos.</tspan></text>
+  </g>
+  <g>
+    <rect x="611" y="1" width="283" height="248" rx="16" fill="url(#cardbg)" stroke="#2de2e6" stroke-opacity="0.55" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.3;0.9;0.3" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="634" y="1" width="60" height="3" rx="1.5" fill="#2de2e6" filter="url(#g)"/>
+    <g transform="translate(632,34)" fill="none" stroke="#2de2e6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" filter="url(#g)"><circle cx="24" cy="24" r="19"/><ellipse cx="24" cy="24" rx="8" ry="19"/><line x1="5" y1="24" x2="43" y2="24"/><path d="M8 14 H40 M8 34 H40"/></g>
+    <text x="634" y="132" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#ffffff">Sitios y landings</text>
+    <text y="166" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#b9a8dc"><tspan x="634" dy="0">Rápidos, modernos y pensados</tspan><tspan x="634" dy="22">para convertir visitas en</tspan><tspan x="634" dy="22">clientes.</tspan></text>
+  </g>
+  <g>
+    <rect x="916" y="1" width="283" height="248" rx="16" fill="url(#cardbg)" stroke="#8b5cff" stroke-opacity="0.55" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.3;0.9;0.3" dur="3s" begin="2.25s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="939" y="1" width="60" height="3" rx="1.5" fill="#8b5cff" filter="url(#g)"/>
+    <g transform="translate(937,34)" fill="none" stroke="#8b5cff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" filter="url(#g)"><rect x="13" y="3" width="22" height="42" rx="5"/><line x1="21" y1="39" x2="27" y2="39"/><path d="M18 14 L23 19 L31 11"/><line x1="18" y1="26" x2="30" y2="26"/><line x1="18" y1="31" x2="26" y2="31"/></g>
+    <text x="939" y="132" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#ffffff">Apps y datos</text>
+    <text y="166" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#b9a8dc"><tspan x="939" dy="0">React Native, APIs en Python</tspan><tspan x="939" dy="22">y dashboards en tiempo real.</tspan></text>
+  </g>
+</svg>

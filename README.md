@@ -1,41 +1,44 @@
-<div align="center">
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Kriss Paz · Fundador de Kpixel"/>
+</p>
 
-# Kriss Paz
+<p align="center">
+  <img src="assets/typing.svg" width="100%" alt="Plataformas web, automatización, apps móviles y dashboards"/>
+</p>
 
-**Fundador de [Kpixel](https://kpixel.vercel.app) · Desarrollo de software a medida**
+<p align="center">
+  <a href="https://kpixel.vercel.app"><img src="https://img.shields.io/badge/kpixel.vercel.app-0c0818?style=for-the-badge&logo=vercel&logoColor=ff2e88&labelColor=0c0818&color=0c0818" alt="kpixel.vercel.app"/></a>
+  <a href="https://www.instagram.com/kpixe.l/"><img src="https://img.shields.io/badge/Instagram-0c0818?style=for-the-badge&logo=instagram&logoColor=2de2e6&labelColor=0c0818&color=0c0818" alt="Instagram"/></a>
+  <a href="mailto:krispaz77@gmail.com"><img src="https://img.shields.io/badge/Email-0c0818?style=for-the-badge&logo=gmail&logoColor=ff9e3d&labelColor=0c0818&color=0c0818" alt="Email"/></a>
+</p>
 
-Construyo plataformas web, automatizaciones y herramientas que resuelven problemas reales:
-desde el sistema de gestión de una iglesia hasta apps móviles, dashboards y pipelines de datos en tiempo real.
+<br>
 
-[![Kpixel](https://img.shields.io/badge/Kpixel-kpixel.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://kpixel.vercel.app)
-[![Instagram](https://img.shields.io/badge/Instagram-kpixe.l-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/kpixe.l/)
-[![Email](https://img.shields.io/badge/Email-krispaz77%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:krispaz77@gmail.com)
+<img src="assets/h-servicios.svg" width="100%" alt="Lo que hago"/>
 
-</div>
+<p align="center">
+  <img src="assets/services.svg" width="100%" alt="Plataformas a medida, automatización, sitios y landings, apps y datos"/>
+</p>
 
----
+<br>
 
-## Lo que hago
+<img src="assets/h-proyectos.svg" width="100%" alt="Proyectos destacados"/>
 
-- **Plataformas web a medida:** sistemas de gestión, paneles de control, registro e inscripciones.
-- **Automatización:** procesos manuales convertidos en flujos que corren solos.
-- **Sitios y landing pages:** rápidos, modernos y pensados para convertir.
-- **Apps móviles y datos:** React Native, APIs en Python y dashboards con datos en tiempo real.
-
----
-
-## Proyectos destacados
-
-| Proyecto | Qué es | Stack |
-|---|---|---|
-| [**Sanctuary Connect**](https://github.com/krisspaz/ebenezer_cuadros) · [demo](https://ebenezer-cuadros.vercel.app) | Gestión de áreas de servicio, equipos y calendarios para una iglesia | JavaScript |
-| [**Expo 360 Meraki**](https://github.com/krisspaz/meraki) | Registro e invitaciones con cupos por taller, lista de espera y panel de administración | TypeScript |
-| [**Mary Recuerda**](https://github.com/krisspaz/dash_mary) | PWA de recordatorios con lenguaje natural: una prioridad a la vez | Next.js · Supabase · Tailwind |
-| [**Signal Catcher**](https://github.com/krisspaz/Datos2_Proyecto) | Pipeline de tracking de anuncios en tiempo real: ingesta, agregación y tolerancia a fallos | TypeScript · Docker |
-| [**Kpixel**](https://github.com/krisspaz/kpixel) · [sitio](https://kpixel.vercel.app) | Sitio corporativo de Kpixel | React · TypeScript · Vite |
+<p align="center">
+  <a href="https://ebenezer-cuadros.vercel.app"><img src="assets/cards/sanctuary.svg" width="49%" alt="Sanctuary Connect"/></a>
+  <a href="https://github.com/krisspaz/meraki"><img src="assets/cards/meraki.svg" width="49%" alt="Expo 360 Meraki"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/krisspaz/dash_mary"><img src="assets/cards/mary.svg" width="49%" alt="Mary Recuerda"/></a>
+  <a href="https://github.com/krisspaz/Datos2_Proyecto"><img src="assets/cards/signal.svg" width="49%" alt="Signal Catcher"/></a>
+</p>
+<p align="center">
+  <a href="https://kpixel.vercel.app"><img src="assets/cards/kpixel.svg" width="49%" alt="Kpixel"/></a>
+  <a href="https://github.com/krisspaz/pagina_lasalud"><img src="assets/cards/farmacia.svg" width="49%" alt="Farmacia La Salud"/></a>
+</p>
 
 <details>
-<summary><b>Blockchain y criptografía</b></summary>
+<summary><b>&nbsp;Blockchain y criptografía · labs</b></summary>
 
 <br>
 
@@ -48,27 +51,18 @@ desde el sistema de gestión de una iglesia hasta apps móviles, dashboards y pi
 
 </details>
 
----
+<br>
 
-## Stack
+<img src="assets/h-stack.svg" width="100%" alt="Stack"/>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,react,nextjs,ts,tailwind,flask,php&theme=dark" alt="Python, React, Next.js, TypeScript, Tailwind, Flask, PHP"/>
+  <br>
+  <img src="https://skillicons.dev/icons?i=symfony,nodejs,supabase,mysql,docker,vercel,git&theme=dark" alt="Symfony, Node.js, Supabase, MySQL, Docker, Vercel, Git"/>
+</p>
 
----
+<br>
 
-## ¿Tienes un proyecto?
-
-Si necesitas digitalizar un proceso o lanzar una plataforma, escríbeme a **[krispaz77@gmail.com](mailto:krispaz77@gmail.com)** o por [Instagram](https://www.instagram.com/kpixe.l/).
+<p align="center">
+  <a href="mailto:krispaz77@gmail.com"><img src="assets/footer.svg" width="100%" alt="¿Tienes un proyecto? Hablemos"/></a>
+</p>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="86" viewBox="0 0 1200 86">
+  <defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#ff2e88"/><stop offset="1" stop-color="#ff2e88" stop-opacity="0"/></linearGradient>
+  </defs>
+  <text x="4" y="46" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="30" font-weight="800" fill="#ff2e88" filter="url(#g)">//</text>
+  <text x="58" y="46" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="32" font-weight="900" letter-spacing="5" fill="#ffffff">LO QUE HAGO</text>
+  <text x="60" y="74" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#9a86c4" letter-spacing="1">soluciones que se usan todos los días</text>
+  <rect x="0" y="82" width="1200" height="2" fill="url(#ln)"/>
+</svg>
