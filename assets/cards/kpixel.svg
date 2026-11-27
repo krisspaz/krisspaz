@@ -12,7 +12,7 @@
   <rect x="1" y="1" width="588" height="248" rx="18" fill="url(#grid)"/>
   <rect x="1" y="1" width="588" height="248" rx="18" fill="url(#orb)"/>
   <rect x="1" y="1" width="588" height="248" rx="18" fill="none" stroke="url(#bd)" stroke-width="2"/>
-  <text x="560" y="92" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="96" font-weight="900" fill="none" stroke="#ff2e88" stroke-opacity="0.35" stroke-width="1.5">05</text>
+  <text x="560" y="92" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="96" font-weight="900" fill="none" stroke="#ff2e88" stroke-opacity="0.35" stroke-width="1.5">04</text>
   <text x="34" y="50" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="3" fill="#ff2e88" filter="url(#g)">SITIO · MARCA</text>
   <text x="34" y="92" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="31" font-weight="900" fill="#ffffff">Kpixel</text>
   <text y="128" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#c4b5e6"><tspan x="34" dy="0">Sitio corporativo de Kpixel: rápido, moderno y listo para</tspan><tspan x="34" dy="24">convertir.</tspan></text>

@@ -26,30 +26,12 @@
 
 <p align="center">
   <a href="https://ebenezer-cuadros.vercel.app"><img src="assets/cards/sanctuary.svg" width="49%" alt="Sanctuary Connect"/></a>
-  <a href="https://github.com/krisspaz/meraki"><img src="assets/cards/meraki.svg" width="49%" alt="Expo 360 Meraki"/></a>
+  <img src="assets/cards/meraki.svg" width="49%" alt="Expo 360 Meraki"/>
 </p>
 <p align="center">
-  <a href="https://github.com/krisspaz/dash_mary"><img src="assets/cards/mary.svg" width="49%" alt="Mary Recuerda"/></a>
-  <a href="https://github.com/krisspaz/Datos2_Proyecto"><img src="assets/cards/signal.svg" width="49%" alt="Signal Catcher"/></a>
-</p>
-<p align="center">
+  <img src="assets/cards/signal.svg" width="49%" alt="Signal Catcher"/>
   <a href="https://kpixel.vercel.app"><img src="assets/cards/kpixel.svg" width="49%" alt="Kpixel"/></a>
-  <a href="https://github.com/krisspaz/pagina_lasalud"><img src="assets/cards/farmacia.svg" width="49%" alt="Farmacia La Salud"/></a>
 </p>
-
-<details>
-<summary><b>&nbsp;Blockchain y criptografía · labs</b></summary>
-
-<br>
-
-| Proyecto | Qué es | Stack |
-|---|---|---|
-| [lab04-bitcoin-wdk](https://github.com/krisspaz/lab04-bitcoin-wdk) | Ciclo completo de transacciones Bitcoin en regtest/testnet con el WDK de Tether | Node.js |
-| [lab9-fee-token](https://github.com/krisspaz/lab9-fee-token) | ERC-20 con fee-on-transfer del 1%, fuzz e invariant tests | Solidity · Foundry |
-| [labs_faltantes](https://github.com/krisspaz/labs_faltantes) | Forense on-chain, vesting, IPFS, P2P con Hyperswarm, Tor y E2EE | Solidity · Node.js |
-| [proyecto_algebra](https://github.com/krisspaz/proyecto_algebra) | Cifrado de Hill con matrices modulares y ataque de texto plano conocido | Python · Jupyter |
-
-</details>
 
 <br>
 
